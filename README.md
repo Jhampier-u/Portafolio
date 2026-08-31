@@ -10,7 +10,8 @@ site/
 ├─ index.html          # página única con todas las secciones
 ├─ css/styles.css      # sistema de diseño pixel-kawaii pastel
 ├─ js/main.js          # datos de proyectos, modal, filtros, typewriter, easter egg
-└─ assets/projects/    # capturas de cada proyecto (shot1.png, shot2.png, …)
+├─ assets/projects/    # capturas de cada proyecto (shot1.webp, shot2.webp, …)
+└─ assets/cv/          # CV en PDF (ES / EN), enlazado desde Contacto
 ```
 
 ## ✨ Qué incluye
@@ -18,9 +19,10 @@ site/
 - **Hero** con avatar pixel-art, ficha de jugador (HP/MP) y máquina de escribir animada.
 - **Sobre mí** con ficha de personaje estilo RPG y frase-filosofía.
 - **Inventario de Skills** con barras animadas y marquee de tecnologías.
-- **Proyectos** filtrables (Full-Stack / Front-End / Pixel Art / Diseño) con galería en modal y zoom de imágenes.
+- **Experiencia** con los puestos actuales y anteriores.
+- **Proyectos** filtrables (Trabajo de cliente / Full-Stack / Front-End / Pixel Art / Diseño) con galería en modal y zoom de imágenes.
 - **Side Quests** (hobbies e intereses).
-- **Contacto** con enlaces a GitHub y demo.
+- **Contacto** con GitHub, WhatsApp, correo y descarga del CV en español e inglés (`assets/cv/`).
 - 🎮 Easter egg: prueba el **código Konami** (↑↑↓↓←→←→ B A).
 
 ## ▶ Ver en local
@@ -47,6 +49,6 @@ python -m http.server -d site 4321
 
 - **Colores**: variables CSS en `:root` (`--pink`, `--lav`, `--magenta`, …) al inicio de `styles.css`.
 - **Proyectos**: edita el array `PROJECTS` en `js/main.js` (nombre, tags, descripción, links, nº de capturas).
-- **Capturas**: reemplaza/añade imágenes en `assets/projects/<proyecto>/shotN.png` y actualiza `shots` en el array.
+- **Capturas**: reemplaza/añade imágenes en `assets/projects/<proyecto>/shotN.webp` y actualiza `shots` en el array.
 
 Hecho con código, café y mucho cariño 💖

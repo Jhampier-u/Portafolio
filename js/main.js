@@ -5,6 +5,84 @@
 /* ---------- PROJECT DATA ---------- */
 const PROJECTS = [
   {
+    id: "dosisderealidad",
+    name: "Dosis de Realidad",
+    cat: "Cliente · Front-End",
+    cats: ["frontend","cliente"],
+    tagline: "Medio digital de noticias con scroll cinemático",
+    shots: 4,
+    tags: ["React 18","Vite 6","Tailwind v4","GSAP","Lenis","WordPress headless","Vercel"],
+    links: [
+      { label: "🌐 Ver en vivo", url: "https://www.dosisderealidad.com" }
+    ],
+    short: "Medio digital ecuatoriano de política y periodismo de investigación. Construí el sitio como una pieza narrativa de scroll continuo, con la redacción publicando desde WordPress headless sin tocar una línea de código.",
+    desc: [
+      "Sitio de un medio digital que cubre política, economía, derecho y corrupción en Ecuador. El encargo pedía algo que no pareciera «otro portal de noticias»: una experiencia editorial de scroll continuo, con animación pesada y fluida, más cerca de una revista de autor que de un agregador.",
+      "El contenido no está quemado en el código. La redacción publica desde un <b>WordPress headless</b> y el front lo consume por su <b>API REST</b> (reportajes, noticias, columnas, multimedia y titulares), de modo que el equipo editorial es autónomo y yo no soy un cuello de botella.",
+      "El sistema de movimiento se apoya en <b>GSAP + ScrollTrigger</b> sincronizado al ticker de <b>Lenis</b>: parallax, scroll horizontal, expansión de imagen por clip-path y reveals enmascarados. Todo se anima sobre <code>transform</code> y <code>clip-path</code> para no provocar reflow, y el sitio entero respeta <code>prefers-reduced-motion</code>."
+    ],
+    feats: [
+      "WordPress headless por API REST: la redacción publica sin depender del equipo técnico",
+      "Hero con pin, expansión de fondo y reveal del logo atados al scroll",
+      "Ticker reactivo a la velocidad de scroll y bento asimétrico con reveal por lotes",
+      "Rutas de artículo, archivos por sección y SEO por página",
+      "Animación sobre compositor (transform / clip-path), sin reflow",
+      "Respeta prefers-reduced-motion y desactiva efectos en punteros táctiles"
+    ]
+  },
+  {
+    id: "polo",
+    name: "Polo & Asociados",
+    cat: "Cliente · Front-End",
+    cats: ["frontend","cliente"],
+    tagline: "Inmobiliaria de lujo en Cuenca",
+    shots: 4,
+    tags: ["React 19","Vite 8","Tailwind v4","GSAP","Lenis","WordPress headless","GA4","Docker","nginx"],
+    links: [
+      { label: "🌐 Ver en vivo", url: "https://www.inmopolo.com" }
+    ],
+    short: "Landing cinemática para una inmobiliaria de lujo: la Catedral de Cuenca se revela a través de una palabra gigante recortada. Con catálogo de propiedades editable, analítica de conversión y SEO por página.",
+    desc: [
+      "Sitio para una agencia inmobiliaria de lujo de Cuenca. La apuesta visual es un <b>hero en dos actos</b>: la Catedral de Cuenca aparece recortada dentro de una palabra gigante (knockout SVG) que se expande hasta llenar la pantalla, con Ken-Burns y un titular editorial que emerge en parallax.",
+      "No es solo una landing: incluye catálogo de propiedades con ficha de detalle, páginas de servicio, testimonios y avalúos, todo alimentado desde <b>WordPress headless</b> para que la agencia publique inmuebles por su cuenta.",
+      "En la parte que de verdad decide si un sitio comercial funciona, monté <b>SEO técnico</b> —metadatos por página, prerender del head, sitemap y datos estructurados— y <b>Google Analytics 4</b> con page_view por ruta y eventos de conversión. El despliegue admite Vercel o Docker + nginx."
+    ],
+    feats: [
+      "Hero en dos actos con knockout SVG y expansión de la Catedral de Cuenca",
+      "Catálogo de propiedades y testimonios editables desde WordPress headless",
+      "SEO por página: metadatos, prerender del head, sitemap y datos estructurados",
+      "GA4 con page_view por ruta y eventos de conversión",
+      "Propiedades destacadas en scroll horizontal con parallax de 3 capas",
+      "Despliegue dual: Vercel o Docker + nginx"
+    ]
+  },
+  {
+    id: "juridicaochoa",
+    name: "Jurídica Ochoa",
+    cat: "Cliente · Front-End",
+    cats: ["frontend","cliente"],
+    tagline: "Bufete de abogados · captación por SEO local",
+    shots: 4,
+    tags: ["Next.js 14","App Router","GSAP","Lenis","Swiper","SEO local"],
+    links: [
+      { label: "🌐 Ver en vivo", url: "https://www.juridicaochoa.com" }
+    ],
+    short: "Landing narrativa para un bufete de Cuenca, con una capa de captación detrás: 8 landings por área y servicio escritas para posicionar en búsquedas locales de «abogados en Cuenca».",
+    desc: [
+      "Landing cinematográfica para el bufete <b>Ochoa Arichávala</b>: secciones a pantalla completa, serif de alto contraste (Playfair Display), fondo azul carbón con acento en latón pulido y un movimiento lento y deliberado que transmite seriedad, no espectáculo.",
+      "Detrás de la pieza narrativa hay una estrategia de captación real: reescribí la home en clave <b>keyword-first</b> para «Abogados en Cuenca» y construí <b>8 landings dedicadas</b>, una por área de práctica y servicio, con contenido propio, enlazadas desde el footer y el sitemap.",
+      "El sistema de movimiento une <b>Lenis</b> y <b>GSAP ScrollTrigger</b> con reveals enmascarados y easing largo de 1 a 1,5 s. El equipo se presenta en un carrusel coverflow con <b>Swiper</b>, y el hero usa vídeo a pantalla completa en loop ping-pong."
+    ],
+    feats: [
+      "8 landings por área y servicio, escritas para búsqueda local y enlazadas por sitemap",
+      "Home reescrita keyword-first para «Abogados en Cuenca»",
+      "Señales locales on-page: Cuenca en el hero, alt y aria descriptivos, foto indexable",
+      "Hero con vídeo a pantalla completa (loop ping-pong) y titular enmascarado",
+      "Carrusel coverflow del equipo con Swiper",
+      "Navbar con scrim y overlay móvil accesible"
+    ]
+  },
+  {
     id: "udaexplore",
     name: "UDAExplore",
     cat: "Full-Stack",
@@ -19,7 +97,7 @@ const PROJECTS = [
     short: "Digitalicé de extremo a extremo la metodología de diagnóstico turístico de la Universidad del Azuay: de 4 hojas de cálculo sin trazabilidad a un entorno colaborativo con cálculo automatizado y control por rol.",
     desc: [
       "Plataforma full-stack que diseñé y desarrollé de extremo a extremo —del modelado de datos al despliegue en producción— para sistematizar el diagnóstico turístico territorial de la Escuela de Turismo de la <b>Universidad del Azuay</b>. Transformó una metodología que vivía en cuatro hojas de cálculo, sin trazabilidad ni colaboración real, en un único entorno con cálculo automatizado, control de acceso por rol y visualizaciones en tiempo real.",
-      "Integra cuatro módulos —Inventario, Vocación Turística, Potencialidad y Percepción— bajo una arquitectura MVC en <b>Laravel 12 / PHP 8.2</b> con persistencia en PostgreSQL. Cada módulo replica con precisión milimétrica los pesos, escalas y fórmulas oficiales validadas por la facultad: la fidelidad metodológica fue innegociable.",
+      "Integra nueve matrices de valoración bajo una arquitectura MVC en <b>Laravel 12 / PHP 8.2</b> con persistencia en PostgreSQL. Cada módulo replica con precisión milimétrica los pesos, escalas y fórmulas oficiales validadas por la facultad: la fidelidad metodológica fue innegociable.",
       "El reto más interesante fue resolver la rigidez del modelo original con un sistema de <b>configuración dinámica de campos por zona</b> (persistido como vector JSON) que reasigna proporcionalmente los pesos cuando un grupo de criterios no aplica al territorio. El despliegue usa un Dockerfile multi-stage en Render con CI/CD desde GitHub."
     ],
     feats: [
@@ -27,7 +105,34 @@ const PROJECTS = [
       "3 roles (Admin, Jefe de Zona, Equipo Operativo) con estados borrador/confirmado",
       "Pesos dinámicos por zona persistidos como vector JSON",
       "Gráficos radar y dispersión por cuadrantes con Chart.js",
-      "Dockerfile multi-stage + despliegue CI/CD en Render bajo HTTPS"
+      "Dockerfile multi-stage + despliegue CI/CD en Render bajo HTTPS",
+      "Suite de tests sobre reglas de acceso, fórmulas ponderadas e integridad"
+    ]
+  },
+  {
+    id: "tcg",
+    name: "ProyectoTCG",
+    cat: "Full-Stack",
+    cats: ["fullstack"],
+    tagline: "Simulador de sobres y constructor de mazos · 3 juegos de cartas",
+    shots: 3,
+    tags: ["TypeScript","Fastify","React","MySQL 8","Redis","Docker Compose","Vitest","Playwright"],
+    links: [
+      { label: "📂 GitHub", url: "https://github.com/Jhampier-u/TCGProyect" }
+    ],
+    short: "Monorepo TypeScript que unifica Magic, Yu-Gi-Oh! y Pokémon TCG en un solo catálogo de más de 73.000 cartas, con apertura de sobres determinista que replica las distribuciones de rareza reales.",
+    desc: [
+      "Simulador de apertura de sobres y constructor de mazos unificado para <b>Magic: The Gathering</b>, <b>Yu-Gi-Oh!</b> y <b>Pokémon TCG</b>, con catálogo propio alimentado desde Scryfall, YGOPRODeck y la API de Pokémon TCG. Es un monorepo TypeScript con API en <b>Fastify</b> y frontend en React.",
+      "El motor de sobres es <b>determinista y auditable</b>: no usa <code>Math.random</code>, de modo que cada apertura es reproducible y verificable. Replica las distribuciones de rareza reales de cada juego, y el usuario ve su colección crecer hacia el 100 % de completitud por set.",
+      "La capa de datos es la parte más exigente: esquema <b>MySQL 8</b> con 25 migraciones versionadas, índices multivaluados sobre JSON y columnas generadas; ingesta con cuota diaria persistida en Redis y cosecha de imágenes a disco. Autenticación con <b>Argon2id + JWT</b> y paginación keyset para recorrer decenas de miles de cartas sin degradar."
+    ],
+    feats: [
+      "Catálogo de +73.000 cartas ingestadas desde 3 APIs externas",
+      "Motor de sobres determinista y auditable, sin Math.random",
+      "Esquema MySQL 8 con 25 migraciones, índices sobre JSON y columnas generadas",
+      "Autenticación Argon2id + JWT y paginación keyset",
+      "Constructor de mazos con motor de reglas por juego e import/export",
+      "Suite Vitest y 11 recorridos E2E en Playwright; entorno con un solo comando de Docker Compose"
     ]
   },
   {
@@ -38,20 +143,49 @@ const PROJECTS = [
     tagline: "Organizador editorial de bibliotecas de Spotify",
     shots: 4,
     tags: ["Next.js 16","TypeScript","Tailwind v4","SQLite","Drizzle ORM","Auth.js v5","Spotify API","Last.fm"],
-    links: [],
+    links: [
+      { label: "📂 GitHub", url: "https://github.com/Jhampier-u/Voidtify" }
+    ],
     short: "App web full-stack que recupera el control de tu biblioteca de Spotify: tags personalizados, smart playlists por reglas, detección de duplicados y stats — con caché local y rate limiting para sobrevivir a la API de Spotify.",
     desc: [
       "Una app web full-stack que devuelve al usuario las herramientas que Spotify esconde tras algoritmos opacos: filtrar por género dentro de una playlist, etiquetar canciones, detectar duplicados y crear <b>smart playlists basadas en reglas</b>. Todo con una interfaz editorial inspirada en revistas de música impresas, no en otra clonación oscura del cliente oficial.",
-      "Apunté a <b>\"magazine spread + vinyl liner notes\"</b> con un sistema visual propio (sin shadcn ni librerías de UI): tipografía editorial Fraunces + JetBrains Mono, paleta cálida con un acento chartreuse quirúrgico, grain sutil y marquee editorial.",
-      "Arquitectura <b>local-first</b>: lo que puede resolverse desde SQLite local no toca Spotify. La biblioteca, los géneros, los tags y las reglas viven en una DB local; Spotify es la fuente de verdad pero no un cuello de botella. Rate limiting global y retry con exponential backoff para sobrevivir a las restricciones de la API."
+      "Apunté a <b>«magazine spread + vinyl liner notes»</b> con un sistema visual propio (sin shadcn ni librerías de UI): tipografía editorial Fraunces + JetBrains Mono, paleta cálida con un acento chartreuse quirúrgico, grain sutil y marquee editorial.",
+      "Arquitectura <b>local-first</b>: lo que puede resolverse desde SQLite local no toca Spotify. La biblioteca, los géneros, los tags y las reglas viven en una DB local; Spotify es la fuente de verdad pero no un cuello de botella. Rate limiting global y retry con backoff exponencial para sostener bibliotecas de más de 30.000 canciones."
     ],
     feats: [
       "Tags personalizados con colores, filtrado y materialización a playlist",
       "Smart playlists con reglas declarativas que se sincronizan a demanda",
       "Detector de duplicados con limpieza un-click + fusión de playlists",
-      "Filtros por género enriquecidos vía Last.fm + Spotify",
+      "Filtros por género enriquecidos vía Last.fm tras la deprecación del endpoint de Spotify",
       "Página de stats: top artistas, álbumes, géneros y evolución temporal",
       "Caché completo de la biblioteca en SQLite + rate limiting global"
+    ]
+  },
+  {
+    id: "pokedex",
+    name: "Pokédex Nacional",
+    cat: "Pixel Art",
+    cats: ["frontend","pixel"],
+    tagline: "PWA de los 1.025 Pokémon · sin frameworks ni build",
+    shots: 3,
+    tags: ["HTML5","CSS3","JavaScript","PokéAPI","PWA","Service Worker","Web Audio API"],
+    links: [
+      { label: "🌐 Ver en vivo", url: "https://jhampier-u.github.io/Pokedex/" },
+      { label: "📂 GitHub", url: "https://github.com/Jhampier-u/Pokedex" }
+    ],
+    short: "Una Pokédex web inmersiva en JS puro que consume la PokéAPI: los 1.025 Pokémon de 9 regiones, instalable como PWA, funciona sin conexión, con audio procedural y cinco herramientas completas.",
+    desc: [
+      "Una Pokédex web de alto nivel técnico construida en <b>HTML, CSS y JavaScript puro</b> —sin frameworks, sin build y sin una sola dependencia externa— que consume la PokéAPI. Integra los <b>1.025 Pokémon</b> de las nueve regiones con un diseño pixel-art fiel al hardware clásico, y se <b>instala como PWA y funciona sin conexión</b> gracias a un service worker.",
+      "Se siente como un Pokédex de verdad: la interfaz se tiñe en vivo con el color del tipo del Pokémon centrado y un <b>acorde ambiental procedural generado con Web Audio API</b> cambia de tonalidad según la región, sin archivos de audio externos.",
+      "El detalle que más me gusta es el <b>modo generación</b>: reconstruye la tabla de tipos y el tipado de cada Pokémon tal y como eran en cualquier generación. En Gen I, Fantasma no afecta a Psíquico y Clefairy es de tipo Normal."
+    ],
+    feats: [
+      "PWA instalable con service worker: funciona sin conexión",
+      "⚔️ Calculadora de daño con la fórmula oficial: naturaleza, EV/IV, objeto, estado, clima y crítico",
+      "🛡️ Constructor de equipo con radar, roles, cobertura y alertas de sinergia",
+      "❓ Quiz de siluetas con racha y récord · 🎲 Ruleta de equipos aleatorios",
+      "Modo generación que reconstruye la tabla de tipos histórica",
+      "Búsqueda difusa tolerante a erratas, enlaces compartibles y export/import en JSON"
     ]
   },
   {
@@ -62,7 +196,10 @@ const PROJECTS = [
     tagline: "Plataforma de diseño personalizado en vivo",
     shots: 4,
     tags: ["HTML5","CSS3","JS ES6+","Canvas API","SVG","Photoshop JSX","clip-path"],
-    links: [],
+    links: [
+      { label: "🌐 Ver en vivo", url: "https://jhampier-u.github.io/Sugoi.st/" },
+      { label: "📂 GitHub", url: "https://github.com/Jhampier-u/Sugoi.st" }
+    ],
     short: "Para una marca cuencana de prendas personalizadas: un editor donde el cliente diseña en vivo sobre mockups fotorrealistas y recibe una cotización automática enviada por WhatsApp. Algo que ninguna marca local del sector ofrecía.",
     desc: [
       "<b>SUGOI Store</b> es una marca cuencana de prendas y accesorios personalizados. Su problema era típico del comercio personalizado: los compradores no podían visualizar su diseño antes de pagar, lo que generaba devoluciones y fricción. Necesitaban algo que ninguna marca local ofrecía: un sitio donde el cliente <b>diseñe en vivo y reciba una cotización automática</b>.",
@@ -78,38 +215,16 @@ const PROJECTS = [
     ]
   },
   {
-    id: "pokedex",
-    name: "Pokédex Research",
-    cat: "Pixel Art",
-    cats: ["frontend","pixel"],
-    tagline: "National Dex interactiva · 1.025 Pokémon",
-    shots: 3,
-    tags: ["HTML5","CSS3","JavaScript","PokéAPI","Web Audio API","localStorage"],
-    links: [{ label: "📂 GitHub", url: "https://github.com/Jhampier-u/Pokedex" }],
-    short: "Una Pokédex web inmersiva en JS puro que consume la PokéAPI: los 1.025 Pokémon de 9 regiones, diseño pixel-art fiel al hardware clásico, audio procedural en tiempo real y cinco minijuegos completos.",
-    desc: [
-      "Una Pokédex web de alto nivel técnico construida en <b>HTML, CSS y JavaScript puro</b> (sin frameworks ni build tools) que consume la PokéAPI. Integra los <b>1.025 Pokémon</b> de las nueve regiones con un diseño pixel-art fiel al hardware clásico.",
-      "Se siente como un Pokédex de verdad: una animación cinematográfica abre el dispositivo, la interfaz se tiñe en vivo con el color del tipo del Pokémon centrado, y un <b>acorde ambiental procedural generado con Web Audio API</b> cambia de tonalidad según la región (Kanto en La menor, Hoenn en Do mayor…), sin archivos de audio externos.",
-      "Cada Pokémon despliega descripción real traducida (30+ versiones del juego), árbol de evolución con métodos detallados, matriz de debilidades calculada en cliente para dual-types, formas alternativas, y tres modos: GRITO (cry real), SHINY y ANIM. Incluye un catálogo coverflow navegable por teclado, swipe y filtros combinados."
-    ],
-    feats: [
-      "🎵 Audio ambiental procedural por región con Web Audio API",
-      "❓ ¿Quién es ese Pokémon? con racha persistida y 3 dificultades",
-      "⚔️ Simulador de batalla 1v1 con fórmula oficial de daño (STAB, efectividad)",
-      "🛡️ Constructor de equipo con radar SVG, roles y alertas de cobertura",
-      "🎲 Ruleta Nuzlocke con filtros y exclusión de legendarios",
-      "Catálogo coverflow + detalle completo con matriz de tipos en cliente"
-    ]
-  },
-  {
     id: "untap",
     name: "Untap",
     cat: "Pixel Art",
     cats: ["fullstack","pixel"],
     tagline: "Gestor de hábitos gamificado · estilo Stardew/GBA",
     shots: 4,
-    tags: ["Full-Stack","Pixel Art","Gamificación","localStorage","Psicología conductual"],
-    links: [],
+    tags: ["TypeScript","Pixel Art","Gamificación","localStorage","Psicología conductual"],
+    links: [
+      { label: "📂 GitHub", url: "https://github.com/Jhampier-u/Untap" }
+    ],
     short: "Un gestor de hábitos full-stack que combina gamificación profunda, pixel art y psicología del comportamiento (BJ Fogg, James Clear) para combatir la procrastinación sin castigar al usuario. Fallar un día no significa rendirse.",
     desc: [
       "Aplicación web full-stack que combina <b>psicología del comportamiento, gamificación profunda y pixel art</b> para combatir la procrastinación de forma sostenible. Inspirada visualmente en Stardew Valley y Pokémon GBA.",
@@ -133,7 +248,10 @@ const PROJECTS = [
     tagline: "Sitio multipágina para un grupo de jóvenes",
     shots: 6,
     tags: ["HTML5","CSS3","JavaScript","GitHub Pages","Diseño modular"],
-    links: [],
+    links: [
+      { label: "🌐 Ver en vivo", url: "https://jhampier-u.github.io/Linaje/" },
+      { label: "📂 GitHub", url: "https://github.com/Jhampier-u/Linaje" }
+    ],
     short: "Sitio web de 9 páginas diseñado y desarrollado de extremo a extremo, sin frameworks, para el grupo de jóvenes de mi iglesia. Arquitectura CSS modular por componente y un sistema de diseño coherente alrededor de una paleta dark + fuego.",
     desc: [
       "Sitio web multipágina que diseñé y desarrollé de extremo a extremo para el grupo de jóvenes de mi iglesia, construido <b>sin frameworks</b> (HTML5, CSS3 y JavaScript vanilla) y desplegado en GitHub Pages.",
@@ -159,7 +277,7 @@ function cardHTML(p){
   <article class="pcard reveal" data-cats="${p.cats.join(" ")}" data-id="${p.id}" tabindex="0">
     <div class="pcard__thumb">
       <span class="pcard__cat">${p.cat}</span>
-      <img src="assets/projects/${p.id}/shot1.png" alt="${p.name}" loading="lazy">
+      <img src="assets/projects/${p.id}/shot1.webp" alt="${p.name}" loading="lazy">
     </div>
     <div class="pcard__body">
       <h3 class="pcard__name">${p.name}</h3>
@@ -193,7 +311,7 @@ function openModal(id){
   const p = PROJECTS.find(x=>x.id===id);
   if(!p) return;
   const shots = Array.from({length:p.shots}, (_,i)=>
-    `<img src="assets/projects/${p.id}/shot${i+1}.png" alt="${p.name} captura ${i+1}" loading="lazy" data-zoom>`).join("");
+    `<img src="assets/projects/${p.id}/shot${i+1}.webp" alt="${p.name} captura ${i+1}" loading="lazy" data-zoom>`).join("");
   const desc = p.desc.map(d=>`<p>${d}</p>`).join("");
   const feats = p.feats.map(f=>`<li>${f}</li>`).join("");
   const tags = p.tags.map(t=>`<span class="tag">${t}</span>`).join("");
